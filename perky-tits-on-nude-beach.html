@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>spybate.me/v/perky-tits-on-nude-beach.html</title>
+
+  <!-- 🎨 STYLE SECTION -->
+  <style>
+    body {
+      background-color: #000;
+      color: #c9a800; /* dark yellow */
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    .video-box {
+      position: relative;
+      width: 1280px;
+      max-width: 95%;
+      aspect-ratio: 16/9;
+      margin: 0 auto;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #111;
+      border: 4px solid #c9a800;
+      box-shadow: 0 0 20px rgba(255,255,0,0.3);
+    }
+
+    /* 🖼️ Thumbnail fits video box perfectly */
+    .thumbnail, iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+      object-fit: cover; /* ensures image fills box */
+    }
+
+    .controls {
+      margin-top: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+    button {
+      background: #c9a800;
+      color: black;
+      font-size: 18px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: orange;
+    }
+
+    /* Small 2nd video */
+    .small-video-container {
+      display: none;
+      position: relative;
+      width: 426px;   /* 240p width */
+      height: 240px;  /* 240p height */
+      margin: 60px auto 0;
+      background: #111;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+    .small-video-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+      border-radius: 15px;
+    }
+
+    /* Overlay above 2nd video */
+    .overlay {
+      position: absolute;
+      top: -60px;
+      left: -60px;
+      width: 546px;
+      height: 360px;
+      display: none;
+      z-index: 2;
+    }
+    .overlay img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* X button in center */
+    .close-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: black;
+      color: white;
+      font-size: 36px;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 50%;
+      cursor: pointer;
+      z-index: 3;
+    }
+    .close-btn:hover {
+      background: rgba(0,0,0,0.8);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🏷️ SITE TITLE -->
+  <h1>Perky tits on nude beach</h1>
+
+  <!-- 🎥 MAIN VIDEO BOX -->
+  <div class="video-box" id="videoBox">
+    <!-- 🖼️ THUMBNAIL IMAGE (CHANGE THIS LINK LATER IF NEEDED) -->
+    <img src="https://media.imagepond.net/media/lkl.png" class="thumbnail" id="thumbnail" alt="Main Video Thumbnail">
+  </div>
+
+  <!-- ▶️ CONTROL BUTTON -->
+  <div class="controls">
+    <button id="playBtn">Play Now</button>
+  </div>
+
+  <!-- 🎬 SMALL SECOND VIDEO -->
+  <div class="small-video-container" id="smallVideoBox">
+    <iframe id="secondVideo" src="" allow="autoplay"></iframe>
+
+    <!-- 🧩 OVERLAY IMAGE ABOVE 2ND VIDEO -->
+    <div class="overlay" id="overlay">
+      <img src="https://media.imagepond.net/media/170bef7875d743bc8.png" alt="Riddle">
+      <button class="close-btn" id="closeOverlay">×</button>
+    </div>
+  </div>
+
+  <!-- ⚙️ SCRIPT SECTION -->
+  <script>
+    const playBtn = document.getElementById("playBtn");
+    const videoBox = document.getElementById("videoBox");
+    const thumbnail = document.getElementById("thumbnail");
+    const smallVideoBox = document.getElementById("smallVideoBox");
+    const secondVideo = document.getElementById("secondVideo");
+    const overlay = document.getElementById("overlay");
+    const closeOverlay = document.getElementById("closeOverlay");
+
+    let mainIframe;
+
+    // ▶️ Play button action
+    playBtn.addEventListener("click", () => {
+      // Hide main thumbnail
+      thumbnail.style.display = "none";
+
+      // Load main YouTube video
+      mainIframe = document.createElement("iframe");
+      mainIframe.src = "https://bunkr.cr/e/Beachsome-HD-dlp_beachsome.com_081-hd-wnGyd5C8.mp4";
+      mainIframe.allow = "autoplay; encrypted-media";
+      mainIframe.style.width = "100%";
+      mainIframe.style.height = "100%";
+      videoBox.innerHTML = ""; // Clear old thumbnail
+      videoBox.appendChild(mainIframe);
+
+      // Show 2nd video
+      smallVideoBox.style.display = "block";
+
+      // Load 2nd video muted
+      secondVideo.src = "https://www.youtube.com/embed/97F62UNAFw8?autoplay=1&mute=1";
+
+      // Show overlay
+      overlay.style.display = "block";
+    });
+
+    // ❌ Close overlay button
+    closeOverlay.addEventListener("click", () => {
+      overlay.style.display = "none";
+    });
+  </script>
+</body>
+</html>
